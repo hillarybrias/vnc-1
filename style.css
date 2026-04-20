@@ -1,0 +1,13 @@
+h1{
+    text-align: center;
+    color: black;
+}
+
+img{
+    width: 200px;
+    height: 300px;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    margin: 0 auto;
+}
